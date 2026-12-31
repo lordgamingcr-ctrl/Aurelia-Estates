@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Estates",
+  "description": "Premium real estate property dealer showcase for buying, selling, and renting luxury villas, apartments, independent houses, commercial properties, and residential plots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
